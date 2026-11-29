@@ -52,3 +52,5 @@ setupFilm('about-video', 'about-video-toggle', 'artist film');
 setupFilm('contact-video', 'contact-motion', 'contact background animation');
 
 setupFilm('storm-video', 'storm-motion', 'storm animation');
+
+setupFilm('collection-film', 'collection-motion', 'collection film');
